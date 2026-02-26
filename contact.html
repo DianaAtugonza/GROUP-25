@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | DAV-JB Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">DAV-JB <span>Solutions</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="contact">
+    <h1>Contact Us</h1>
+    <p class="contact-subtitle">Tell us about your idea, and we’ll get back to you with the best way DAV-JB Solutions can help.</p>
+
+    <div class="contact-grid">
+        <div class="contact-card contact-form-card">
+            <h2>Send Us a Message</h2>
+            <form action="https://formspree.io/f/maqdvdnw" method="POST">
+                <div class="form-row">
+                    <input type="text" name="fullName" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <select name="service" required>
+                    <option value="" disabled selected>Select a service you’re interested in</option>
+                    <option value="IT Consulting">IT Consulting</option>
+                    <option value="Cybersecurity">Cybersecurity</option>
+                    <option value="Network Solutions">Network Solutions</option>
+                    <option value="Software Development">Software Development</option>
+                    <option value="Training & Workshops">Training &amp; Workshops</option>
+                    <option value="Other">Other (please describe below)</option>
+                </select>
+                <textarea name="message" placeholder="Share a bit more about your project or question..." rows="4" required></textarea>
+                <input type="hidden" name="_subject" value="New message from DAV-JB Solutions contact form">
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <div class="contact-card contact-info-card">
+            <h2>Other Ways to Reach Us</h2>
+
+            <div class="contact-block">
+                <h3>Optional Services</h3>
+                <ul class="contact-services-list">
+                    <li>▪ IT audits & health checks</li>
+                    <li>▪ Infrastructure monitoring & support</li>
+                    <li>▪ Data backup & disaster recovery</li>
+                    <li>▪ Staff cybersecurity awareness training</li>
+                    <li>▪ Custom dashboards & reporting</li>
+                </ul>
+            </div>
+
+            <div class="contact-block">
+                <h3>Social & Direct Contact</h3>
+                <p class="contact-text">Prefer a quick chat? Reach us through any of these channels:</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">Twitter / X</a>
+                </div>
+                <p class="contact-text">
+                    Or email us at
+                    <a href="mailto:info@dav-jbsolutions.com" class="email-link">info@dav-jbsolutions.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">DAV-JB <span>Solutions</span></div>
+        <p class="footer-tagline">Growth. Harmony. Innovation.</p>
+        <p class="footer-copy">© 2026 DAV-JB Solutions. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
